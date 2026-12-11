@@ -19,7 +19,7 @@ services:
     stdin_open: true
     platform: linux/amd64
     environment:
-      - PGSERVICE=${PGSERVICE:-pg_tww}
+      - PGSERVICE=${PGSERVICE:-pg_qwat}
     volumes:
       - .:/pum
       - ${PGSERVICEFILE:-./datamodel/.docker/.pg_service.conf}:/.pg_service.conf:ro
